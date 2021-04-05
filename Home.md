@@ -1,2 +1,2 @@
-### [English](https://github.com/redisson/redisson/wiki/Table-of-Content) 
-### [ÖÐÎÄ](https://github.com/redisson/redisson/wiki/Ä¿Â¼)
+### [English](https://github.com/ALANSUDA/redisson/wiki/Table-of-Content) 
+### [ä¸­æ–‡](https://github.com/ALANSUDA/redisson/wiki/)
